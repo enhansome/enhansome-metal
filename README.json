@@ -402,10 +402,10 @@
                 "language": "HTML",
                 "license": null,
                 "last_commit": "2026-07-21T15:01:30Z",
-                "open_issues": 49,
+                "open_issues": 51,
                 "owner": "terkelg",
                 "repo": "awesome-creative-coding",
-                "stars": 15679,
+                "stars": 15682,
                 "topics": [
                   "3d-graphics",
                   "art",
@@ -451,11 +451,11 @@
             "id": 1580036,
             "language": "Swift",
             "license": "GPL-2.0",
-            "last_commit": "2026-12-01T23:31:11Z",
+            "last_commit": "2026-12-03T02:06:19Z",
             "open_issues": 73,
             "owner": "gnachman",
             "repo": "iTerm2",
-            "stars": 18352,
+            "stars": 18356,
             "topics": []
           },
           "first_seen": "2026-08-28T17:41:53.339Z"
@@ -500,7 +500,7 @@
             "id": 67071724,
             "language": "Swift",
             "license": null,
-            "last_commit": "2026-10-21T21:24:06Z",
+            "last_commit": "2026-12-02T21:53:20Z",
             "open_issues": 0,
             "owner": "endavid",
             "repo": "VidEngine",
@@ -763,7 +763,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T00:19:14.364Z",
+    "last_updated": "2026-12-03T05:33:43.962Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of Metal and MetalKit projects and resources. Very much work in progress.",
